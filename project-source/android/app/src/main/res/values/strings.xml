@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Emoji Dodge</string>
+    <string name="title_activity_main">Emoji Dodge</string>
+    <string name="package_name">com.emoji.dodge</string>
+    <string name="custom_url_scheme">com.emoji.dodge</string>
+</resources>
